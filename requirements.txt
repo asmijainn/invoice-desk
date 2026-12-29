@@ -1,0 +1,12 @@
+streamlit>=1.40
+pandas
+pdfplumber
+pypdfium2
+reportlab
+openpyxl
+rapidfuzz
+python-dotenv
+requests
+rapidocr>=3.4
+onnxruntime
+pytest
